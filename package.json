@@ -1,16 +1,39 @@
 {
   "name": "autonomous-agent-ts",
-  "version": "1.0.0",
-  "main": "index.js",
+  "version": "0.1.0",
+  "description": "🤖 基于 pi-mono 的自主智能体框架 | Autonomous agent framework with memory and self-evaluation",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
+    "build": "tsc",
     "test": "vitest",
     "test:run": "vitest run",
-    "build": "tsc",
-    "start": "node dist/index.js"
+    "test:coverage": "vitest run --coverage",
+    "example": "ts-node examples/demo.ts",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "ai",
+    "agent",
+    "autonomous",
+    "pi-mono",
+    "llm",
+    "memory",
+    "self-evaluation",
+    "typescript"
+  ],
+  "author": "bundy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1695365384/autonomous-agent-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/1695365384/autonomous-agent-ts/issues"
+  },
+  "homepage": "https://github.com/1695365384/autonomous-agent-ts#readme",
   "dependencies": {
     "@mariozechner/pi-agent-core": "^0.58.4",
     "@mariozechner/pi-ai": "^0.58.4"
@@ -21,6 +44,5 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
     "vitest": "^4.1.0"
-  },
-  "description": ""
+  }
 }
